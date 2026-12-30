@@ -2,8 +2,8 @@
 
 - **记录日期**：2026-12-25 (PST)
 - **学习者**：Xue Fei
-- **在线站点**：<https://feixue837-oss.github.io/B/>
-- **源码仓库**：<https://github.com/feixue837-oss/B>
+- **在线站点**：<https://feixue837-oss.github.io/Grammar-Tree-Japanese/>
+- **源码仓库**：<https://github.com/feixue837-oss/Grammar-Tree-Japanese>
 
 ---
 
@@ -13,15 +13,15 @@
 - **框架与托管**：Astro 静态站点 + GitHub Pages 自动部署（推送或合并到 `main` 即自动构建上线）。
 - **版本快照**：
   - `v1.0.0-standalone-anime`（`52e576b`）：独立动漫模块阶段快照（改动前保留）。
-  - 当前主线最新合并：`ec8b6ea`（[PR #4](https://github.com/feixue837-oss/B/pull/4)，Squash and merge）。
+  - 当前主线最新合并：`ec8b6ea`（[PR #4](https://github.com/feixue837-oss/Grammar-Tree-Japanese/pull/4)，Squash and merge）。
 
 ### 2. 已启用的学习模块
-- **日语语法骨架（20 周，双视图并存、进度互通）**：<https://feixue837-oss.github.io/B/ja/>
+- **日语语法骨架（20 周，双视图并存、进度互通）**：<https://feixue837-oss.github.io/Grammar-Tree-Japanese/ja/>
   - **按表达功能（20 周主线）**：按“想表达什么”串联（基本判断与助词 → 动词变形与连句 → 条件/推测/被动使役 → 敬语与书面表达）。
   - **JLPT 分级视图（N5 → N4 → N3）**：同一套 20 周内容按考试台阶切分——`Week 1–10`（N5）、`Week 11–17`（N4）、`Week 18–20`（N3）。
-- **英语语法骨架（18 周）**：<https://feixue837-oss.github.io/B/en/>
+- **英语语法骨架（18 周）**：<https://feixue837-oss.github.io/Grammar-Tree-Japanese/en/>
 - **动漫语境对照模块**：
-  - 嵌在每一周日语学习页的 10 句日常例句下方（`Week 01–20` 每周至少 2 句），同时保留按作品浏览的独立库：<https://feixue837-oss.github.io/B/ja/anime/>。
+  - 嵌在每一周日语学习页的 10 句日常例句下方（`Week 01–20` 每周至少 2 句），同时保留按作品浏览的独立库：<https://feixue837-oss.github.io/Grammar-Tree-Japanese/ja/anime/>。
   - 共 **55 张对照卡**：《名侦探柯南》20 张、《鸣潮》19 张、《罪恶王冠》16 张。
   - 严格区分出处：**32 张「原台词」**（标明说话人物 + 确切集数/章节 + 情节）与 **23 张「语境例句」**（标明典型人物 + 典型桥段，不编造集数）。支持在总览页按出处筛选。
 - **「初学分词」辅助模式**（默认开启，状态保存在浏览器 `localStorage`，可一键关闭恢复无空格原句）：
@@ -32,7 +32,7 @@
 - **其他内置工具**：
   - 浏览器 Web Speech API 发音朗读（`ja-JP` / `en-US`）。
   - 浏览器本地 `localStorage` 进度打卡与每周底部微输出日记草稿箱。
-  - 课程排序依据与参考书目文档：[CURRICULUM-RATIONALE.md](https://github.com/feixue837-oss/B/blob/main/CURRICULUM-RATIONALE.md)。
+  - 课程排序依据与参考书目文档：[CURRICULUM-RATIONALE.md](https://github.com/feixue837-oss/Grammar-Tree-Japanese/blob/main/CURRICULUM-RATIONALE.md)。
 
 ### 3. 当前起步状态（2026-12-25）
 - **当前主攻**：日语 **JLPT N5 / Week 1**（基本判断句 `は / です・だ` 与指示代词 `こそあど`）——10 句日常例句 + 2 句动漫对照。
@@ -62,7 +62,7 @@
 1. **为什么保留两套日语视图？**
    - 底层是完全同一套 20 周内容，进度互通；「按表达功能」适合顺着说话逻辑推进，「JLPT 分级」适合直观看到 N5 → N4 → N3 的台阶进度，按手感随时切换。
 2. **为什么把动漫模块嵌进每周页面？**
-   - 避免动漫库被孤立成“另一个频道”，让学习者在刷完每周 10 句标准日常例句后，立刻看到同一语法在熟悉作品中的真实语境与礼貌体对照；同时保留 `/B/ja/anime/` 作为按作品翻看的总览库。
+   - 避免动漫库被孤立成“另一个频道”，让学习者在刷完每周 10 句标准日常例句后，立刻看到同一语法在熟悉作品中的真实语境与礼貌体对照；同时保留 `/Grammar-Tree-Japanese/ja/anime/` 作为按作品翻看的总览库。
 3. **为什么严格区分「原台词」与「语境例句」？**
    - 坚持不编造出处：能查证的 32 条换成了真实原台词并注明人物、确切集数/章节和情节；暂时核实不到确切集数的 23 条坦诚标为「语境例句」，只给典型人物和桥段。
 4. **初学者分不清日语词边界，为什么选「1 + 2」而不是全词性标色？**
